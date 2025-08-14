@@ -16,4 +16,4 @@ final_price = calculate_discount(original_price, discount_percent)
 if discount_percent >= 20:
     print(f"After applying a {discount_percent}% discount, the final price is: Ksh{final_price:.2f}")
 else:
-    print(f"No discount applied. The original price is: ${original_price:.2f}")
+    print(f"No discount applied. The original price is: Ksh{original_price:.2f}")
