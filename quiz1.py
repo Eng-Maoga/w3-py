@@ -6,7 +6,7 @@ def calculate_discount(price, discount_percent):
     else:
         return price  # If the discount is less than 20%, return the original price.
 
-# Test the function with some examples
+# example(s) of the function
 print(calculate_discount(100, 25))  # Should apply 25% discount → 75.0
 print(calculate_discount(100, 15))  # Should return original price → 100
 print(calculate_discount(200, 20))  # Should apply 20% discount → 160.0
